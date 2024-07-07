@@ -9,7 +9,7 @@ This project is crowd sourced information focused on the reverse engineering of 
 # Hardware versions of M3.x
 # Software Versions of M3.x ROM
 # Structure of the ROM
-# ...TBD
+## ...TBD
 # Applications
 # Evolution and Future Trends
 # Conclusion
