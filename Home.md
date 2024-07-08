@@ -7,7 +7,7 @@ This project is crowd sourced information focused on the reverse engineering of 
 
 # M-Motronic system overview
 * ### The M-Motronic book from Bosch
-* ### Wiring schematic
+* ### Wiring schematics
 * ### Pinouts
 * ### Sensors
 # Technical Specifications of DME 3.x
@@ -20,10 +20,21 @@ This project is crowd sourced information focused on the reverse engineering of 
 # Hardware versions of M3.x
 * ### The cars and DME hardware
 # Software Versions of M3.x ROM
-
+* ### Version descriptions
+* ### Rare Versions and BMW update capability
+* ### e34/e36 413-609/623/715/744
+* ### e36 M3 506-965
+* ### Alpina B3 413-a677-1
 # Structure of the ROM
-## ...TBD
+* ### ...TBD
 # Applications
+* ### Engine Swaps
+* ### Offroad/Race tuning
+* ### Calibration for part changes and forced induction
 # Evolution and Future Trends
+* ### Professional tuner development
+* ### What about the DIY community
+# The Code Theory
+* ### ...TBD
 # Conclusion
 
